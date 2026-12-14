@@ -142,5 +142,6 @@ date_made,target_date,predicted_price,actual_price,error,regime,ttf_eur_mwh,stat
 2026-12-09,2026-12-10,131.89,161.05,-29.16,elevated,,ok
 2026-12-10,2026-12-11,142.32,182.32,-40.0,elevated,,ok
 2026-12-11,2026-12-12,134.34,164.31,-29.97,elevated,,ok
-2026-12-12,2026-12-13,135.27,,,elevated,,ok
+2026-12-12,2026-12-13,135.27,172.18,-36.91,elevated,,ok
 2026-12-13,2026-12-14,140.66,,,elevated,,ok
+2026-12-14,2026-12-15,134.54,,,elevated,,ok
